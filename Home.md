@@ -70,9 +70,10 @@ sudo mysql -u root
 
     alter table tweet add author varchar(100) not null;
 
-  
+    insert into tweet (body, created_at, author) values ("hello world", now(), now(), 
+    "hampus");
 
-    
+    select * from tweet;
 
 
 
