@@ -4,49 +4,44 @@ Welcome to the wsp1-mysql wiki!
 
 kör igång ubuntu 
 kör
-   sudo apt service mysql restart
-   sudo apr service apache2 restart
 
-Om apache2 bråkar pga. port 80. Starta services / tjänster i Windows. Stoppa branchcache och starta om apache2
 
-wsp1-mysql
+##wsp1-mysql
 Intro till MYSQL
 
 Starta server
-Kör igång Ubuntu(kör du redan linux så...)
 
-kör
 
-sudo service mysql restart
-sudo service apache2 restart
-Om apache2 bråkar pga. port 80. Starta services / tjänster i Windows. Stoppa branchcache och starta om apache2
 
-MYSQL
-setup Kör
 
-sudo mysql -u root
+## MYSQL
+För att starta mysql
+
+    sudo mysql -u root
+ev
+    sudo service mysql restart
+
+Ifall apache2 inte fungerar
+    sudo apt service apache2 restart
+    
+För att skapa ny användare
+    GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';
 
 #kommandon
-    sudo service restart
-
-    grandt all privlegaes
-
-    create database ...;
-
+För att skapa ny databas
+    create database "database name";
+För att visa databaser
     show databases;
-//Då borde nya databasen komma upp.
+
 
     id int unsigned auto-increment primary
 
     create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
-//lägger till en table i test
 
     show tables;
 
-    alter table test add body varchar(255) not null;
+    alter table "table name" add body varchar(255) not null;
 
-    describe test;
-//det visar vad som är i test
    +-------+------------------+------+-----+---------+----------------+
    | Field | Type             | Null | Key | Default | Extra          |
    +-------+------------------+------+-----+---------+----------------+
@@ -54,26 +49,26 @@ sudo mysql -u root
    | body  | varchar(255)     | NO   |     | NULL    |                |
    +-------+------------------+------+-----+---------+----------------+
 
-    insert into test (body) values ("jag hoppas att det funkar");
+    insert into "table name" (body) values ("jag hoppas att det funkar");
 
-    select * from test;
+    select * from "table name";
     
-    use sqlinfo;
+    use "database name";
 
-    create table tweet;
+    create table "table name";
 
-    create table tweet (id int unsigned auto_increment, body varchar(140) not null, primary key(id)) engine=innodb;
+    create table "table name" (id int unsigned auto_increment, body varchar(140) not null, primary key(id)) engine=innodb;
 
-    describe tweet;
+    describe "table name";
   
-    alter table tweet add created_at timestamp NULL, add updated_at timestamp NULL;
+    alter table "table name" add created_at timestamp NULL, add updated_at timestamp NULL;
 
-    alter table tweet add author varchar(100) not null;
+    alter table "table name" add author varchar(100) not null;
 
-    insert into tweet (body, created_at, author) values ("hello world", now(), now(), 
+    insert into "table name" (body, created_at, author) values ("hello world", now(), now(), 
     "hampus");
 
-    select * from tweet;
+    select * from "table name";
 
 
 
