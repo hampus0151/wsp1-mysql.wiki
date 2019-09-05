@@ -1,20 +1,7 @@
 Welcome to the wsp1-mysql wiki!
 
-## Starta server
+## Intro till MYSQL
 
-kör igång ubuntu 
-kör
-
-
-##wsp1-mysql
-Intro till MYSQL
-
-Starta server
-
-
-
-
-## MYSQL
 För att starta mysql
 
     sudo mysql -u root
@@ -30,7 +17,7 @@ För att skapa ny användare
 
     GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';
 
-##kommandon
+## Kommandon
 
 För att skapa ny databas¨
 
@@ -49,12 +36,12 @@ För att visa databaser
 
     alter table "table name" add body varchar(255) not null;
 
-   +-------+------------------+------+-----+---------+----------------+
-   | Field | Type             | Null | Key | Default | Extra          |
-   +-------+------------------+------+-----+---------+----------------+
-   | id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
-   | body  | varchar(255)     | NO   |     | NULL    |                |
-   +-------+------------------+------+-----+---------+----------------+
+    +-------+------------------+------+-----+---------+----------------+
+    | Field | Type             | Null | Key | Default | Extra          |
+    +-------+------------------+------+-----+---------+----------------+
+    | id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+    | body  | varchar(255)     | NO   |     | NULL    |                |
+    +-------+------------------+------+-----+---------+----------------+
 
     insert into "table name" (body) values ("jag hoppas att det funkar");
 
