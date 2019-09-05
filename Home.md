@@ -30,7 +30,7 @@ För att visa databaser
 
     id int unsigned auto-increment primary
 
-    create table test (id int unsigned auto_increment, primary key (id)) engine=innodb;
+    create table "table name" (id int unsigned auto_increment, primary key (id)) engine=innodb;
 
     show tables;
 
@@ -42,6 +42,8 @@ För att visa databaser
     | id    | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
     | body  | varchar(255)     | NO   |     | NULL    |                |
     +-------+------------------+------+-----+---------+----------------+
+
+För att skriva i "bodyn" på "table name"
 
     insert into "table name" (body) values ("jag hoppas att det funkar");
 
@@ -59,8 +61,7 @@ För att visa databaser
 
     alter table "table name" add author varchar(100) not null;
 
-    insert into "table name" (body, created_at, author) values ("hello world", now(), now(), 
-    "hampus");
+    insert into "table name" (body, created_at, author) values ("hello world", now(), now(),"hampus");
 
     select * from "table name";
 
