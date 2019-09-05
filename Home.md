@@ -30,7 +30,8 @@ För att skapa ny användare
 
     GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';
 
-#kommandon
+##kommandon
+
 För att skapa ny databas¨
 
     create database "database name";
