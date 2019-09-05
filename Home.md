@@ -19,18 +19,24 @@ För att starta mysql
 
     sudo mysql -u root
 ev
+
     sudo service mysql restart
 
 Ifall apache2 inte fungerar
+
     sudo apt service apache2 restart
     
 För att skapa ny användare
+
     GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';
 
 #kommandon
-För att skapa ny databas
+För att skapa ny databas¨
+
     create database "database name";
+
 För att visa databaser
+
     show databases;
 
 
