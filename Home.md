@@ -65,6 +65,8 @@ För att skriva i "bodyn" på "table name"
 
     select * from "table name";
 
+    
+
 
 
 
